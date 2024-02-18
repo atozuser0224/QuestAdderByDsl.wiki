@@ -75,3 +75,10 @@ end(listOf("this is set at register last part"), 20,"npc", "helpmessage", Materi
 4. 메시지2
 5. 아이템
 6. 아이템이름
+
+# 중요
+
+![image](https://github.com/atozuser0224/QuestAdderByDsl/assets/124233192/40268eed-ec5a-47b9-bca9-c11fd58403a6)
+이거 바꾸시고 
+![image](https://github.com/atozuser0224/QuestAdderByDsl/assets/124233192/5607eebb-e6f2-4296-a870-fee70f904aeb)
+이것도 바꿔주세요
