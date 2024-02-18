@@ -75,7 +75,15 @@ end(listOf("this is set at register last part"), 20,"npc", "helpmessage", Materi
 4. 메시지2
 5. 아이템
 6. 아이템이름
-
+# 달성요건
+```kotlin
+val qm = Bukkit.getPluginManager().getPlugin("QuestManager") as QuestManager
+```
+퀘스트 매니저를 호출한뒤 
+```java
+   qm.addingquest구문 실행
+   겁나 중요한거 addquest는 실행하면 안됨
+```
 # 중요
 
 ![image](https://github.com/atozuser0224/QuestAdderByDsl/assets/124233192/40268eed-ec5a-47b9-bca9-c11fd58403a6)
