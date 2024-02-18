@@ -1,6 +1,7 @@
 * [시작](Home)
 * [예제](Introduction)
 * [요소](Usage)
+  * [register](Usage#register)
   * [text](Usage#getting-started)
   * [accept](Usage#accept)
   * [reject](Usage#reject)
