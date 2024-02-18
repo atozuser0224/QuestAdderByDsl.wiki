@@ -20,21 +20,19 @@
 
 
 # Register
+```kotlin
+this.register("example", listOf("예제 퀘스트"),Material.GRASS_BLOCK){
+                
+}
+```
+register는 퀘스트의 시작을 나타냅니다.
+register구문으로 인해 퀘스트가 나눠지니 유의 하십시오
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+register의 구성요소로는 
+1. 퀘스트의 id (중복하지 마십시오.)
+2. 퀘스트 시작시 구문
+3. 아이템 이름
+이 존재합니다.
 # text
 ```kotlin
 text(listOf("run third"),Material.BOW,"third"){
@@ -50,3 +48,30 @@ text의 구성요소로는
 2. 표시할 아이템
 3. 아이템 이름
 이 존재합니다.
+
+# accept
+
+텍스트 요소와 비슷하지만 더 이상 진행할수 없습니다.
+퀘스트를 수락합니다.
+
+# reject
+
+accept와 마찬가지 입니다.
+퀘스트를 거절합니다.
+
+# end
+
+```java
+end(listOf("this is set at register last part"), 20,"npc", "helpmessage", Material.GREEN_WOOL, "성공"){
+                    //success do
+                }
+```
+엔드요소는 레지스터 함수의 가장 아래에 위치해야합니다.
+
+구성요소
+1. 메시지
+2. 퀘스트를 달성하기 위한 목표의 갯수
+3. npc의 이름
+4. 메시지2
+5. 아이템
+6. 아이템이름
