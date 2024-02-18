@@ -2,7 +2,7 @@
 * [예제](Introduction)
 * [요소](Usage)
   * [register](Usage#register)
-  * [text](Usage#getting-started)
+  * [text](Usage#text)
   * [accept](Usage#accept)
   * [reject](Usage#reject)
   * [end](Usage#end)
